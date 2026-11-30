@@ -17,18 +17,18 @@ export default function Landing() {
     { i: ShieldCheck, h: t("featPrivacy"), d: t("featPrivacyD") },
   ];
   return (
-    <main className="bg-hero min-h-dvh">
+    <main className="bg-hero min-h-dvh overflow-x-clip">
       <header className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-4">
         <Logo />
         <nav className="flex items-center gap-1">
           <LangToggle /><ThemeToggle />
-          <Button asChild variant="outline" size="sm"><Link href="/login">{t("signIn")}</Link></Button>
+          <Button asChild variant="outline" size="sm" className="hidden sm:inline-flex"><Link href="/login">{t("signIn")}</Link></Button>
         </nav>
       </header>
       <section className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-10 md:grid-cols-2 md:py-16">
         <div className="space-y-5">
           <p className="inline-block rounded-full bg-soft px-3 py-1 text-sm font-semibold text-brand">{t("tagline")}</p>
-          <h1 className="text-4xl font-extrabold leading-tight md:text-5xl"><span className="text-gradient">{t("heroTitle")}</span></h1>
+          <h1 className="text-4xl font-extrabold leading-snug md:text-5xl"><span className="text-gradient">{t("heroTitle")}</span></h1>
           <p className="text-lg text-muted">{t("heroSub")}</p>
           <p className="font-semibold text-navy">{t("slogan")}</p>
           <div className="flex flex-wrap gap-3">
