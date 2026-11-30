@@ -7,7 +7,7 @@ export function LangToggle() {
   const { locale, setLocale, t } = useI18n();
   return (
     <Button variant="ghost" size="sm" onClick={() => setLocale(locale === "ar" ? "en" : "ar")} aria-label="Switch language" data-testid="lang-toggle">
-      <Languages size={16} /> {t("langToggle")}
+      <Languages size={16} /> <span className="hidden sm:inline">{t("langToggle")}</span>
     </Button>
   );
 }
